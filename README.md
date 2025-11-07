@@ -67,15 +67,6 @@ source venv/bin/activate  # Linux/Mac
 pip install -r requirements.txt
 ```
 
-requirements.txt:
-
-```
-pyTelegramBotAPI==4.15.2
-pymongo==4.5.0
-requests==2.31.0
-colorama==0.4.6
-```
-
 1. Create configuration file
 
 ```json
